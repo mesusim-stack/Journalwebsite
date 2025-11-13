@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journaling</title>
+  <link rel="stylesheet" href="journalpage.css">
+</head>
+<body>
+  <header class="header-container">
+    <h1>● My Journal ●</h1>
+    <h4>Every moment is worth writing down...</h4>
+    <!-- Simple logout link (no JS) -->
+    <a class="logout" href="index.html" aria-label="Logout">Logout</a>
+  </header>
+
+
+    <main class="journal-page">
+      <div class="controls">
+        <select id="themeSelector">
+          <option value="">Choose a theme:</option>
+          <option value="safePlace">My safe place</option>
+          <option value="todaysDream">Today's Dreams</option>
+          <option value="futureLetter">A Letter to My Future Self</option>
+        </select>
+      </div>
+
+      <p id="promptText" class="prompt">Let your mind calm as you write...</p>
+      <textarea id="journalEntry" placeholder="Write whatever you want now..."></textarea>
+      <div id="stickerCanvas" class="canvas"></div>
+    </main>
+  </div>
+  </body>
+</html>

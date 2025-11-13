@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap");
+
+/* Minimal stylesheet for index.html only - unrelated panels/animations removed */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; font-family: 'Poppins', sans-serif; }
+
+/* Center the sign-in box vertically and horizontally */
+body { display: flex; align-items: center; justify-content: center; background: transparent; }
+
+:root{ --bg:#f9f3e5; --panel:#fef6e4; --accent:#f4e6bb; --text:#5e4b56; --muted:#846851 }
+html,body{height:100%;margin:0;padding:0;font-family: 'Segoe UI', Roboto, Arial, sans-serif;background:var(--bg)}
+body{display:flex;align-items:center;justify-content:center; background-image: url('images/pinkbod.jpg'); background-size:cover; background-repeat:no-repeat; background-position:center; background-blend-mode:darken}
+.forms-container{width:100%;max-width:520px;padding:28px;box-sizing:border-box}
+.signin-signup form{background:var(--panel);border:1px solid #f3d2c1;border-radius:12px;padding:26px;color:var(--text);box-shadow:0 8px 24px rgba(142,89,102,0.12)}
+.title{margin:0 0 6px 0;color:var(--muted);font-family:'Playfair Display',serif}
+.form-purpose{color:var(--text);margin:6px 0 14px;font-size:0.95rem}
+.input-field{display:flex;align-items:center;gap:10px;margin-bottom:12px;background:rgba(255,250,244,0.9);padding:8px 10px;border-radius:8px}
+.input-field i{color:var(--muted);opacity:0.95}
+.input-field input{flex:1;background:transparent;border:0;outline:0;color:var(--text);font-size:1rem}
+
+.forms-container { width: 100%; max-width: 420px; padding: 20px; }
+
+.signin-signup { width: 100%; }
+
+form { background: rgba(255,255,255,0.06); border-radius: 12px; padding: 24px; box-shadow: 0 8px 24px rgba(0,0,0,0.4); color: #fff; }
+
+.title { font-size: 1.8rem; margin-bottom: 6px; color: #140909; }
+.form-purpose { font-size: 0.95rem; color: rgba(12, 6, 6, 0.85); margin-bottom: 12px; }
+
+.input-field { display:flex; align-items:center; gap:10px; background: rgba(255,255,255,0.03); padding:10px; border-radius:8px; margin-bottom:12px; }
+.input-field i { color: #060202; }
+.input-field input { background: transparent; border: none; outline: none; color: #0b0303; width:100%; }
+
+.btn { width:100%; padding:10px; border-radius:8px; border:0; cursor:pointer; background: linear-gradient(90deg,#ff8a00,#e52e71); color:#fff; font-weight:600 }
+
+@media (max-width:480px) { .forms-container{ padding:12px } form{ padding:18px } }
