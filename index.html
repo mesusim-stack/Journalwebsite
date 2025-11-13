@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignIn&SignUp</title>
+    <link rel="stylesheet" type="text/css" href="frontpage.css" />
+    <script src="https://kit.fontawesome.com/64d58efce2.js"></script>
+<body>
+    <div class="forms-container">
+      <div class="signin-signup">
+        <form id="loginForm" action="journalpage.html" method="GET" autocomplete="off">
+          <h2 class="title">Login</h2>
+          <p class="subtitle">Protected Access Portal</p>
+          <p class="form-purpose">Para sa pag-login sa site — ilagay ang username at password. Ang impormasyon ay hindi ise-save sa browser.</p>
+          
+          <div class="input-field">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" placeholder="Enter your username" required autocomplete="off" />
+          </div>
+          
+          <div class="input-field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Enter your password" required autocomplete="new-password" />
+          </div>
+          
+          <button type="submit" class="btn">
+            <span class="icon"></span> Login 
+          </button>
+          
+          <div class="forgot-password">
+            <a href="#">Forgot Password?</a>
+          </div>
+        </form>
+        
+        <div class="form-footer">
+          <p>Need an account? <a href="newaccount.html" style="color: #1a2a6c; text-decoration: none;">Create Account</a></p>
+          <p>Contact Us: <a href="contactadmin.html" class="word">Contact Administrators</a></p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+        let loginAttempted = false;
+        
+        function handleLogin() {
+            if (loginAttempted) {
+                document.getElementById('message').textContent = "Login already processed. Please wait...";
+                document.getElementById('message').style.color = "red";
+                return false; // Prevent form submission
+            }
+            
+            // Get form values
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            
+            // Simple validation
+            if (!username || !password) {
+                document.getElementById('message').textContent = "Please fill in all fields";
+                document.getElementById('message').style.color = "red";
+                return false;
+            }
+            
+            // Mark login as attempted
+            loginAttempted = true;
+            
+            // Disable form inputs
+            document.getElementById('username').disabled = true;
+            document.getElementById('password').disabled = true;
+            document.getElementById('loginBtn').disabled = true;
+            document.getElementById('loginBtn').textContent = "Processing...";
+            
+            // Show success message
+            document.getElementById('message').textContent = "Login successful! Redirecting...";
+            document.getElementById('message').style.color = "green";
+            
+            // Allow form to submit normally
+            return true;
+        }
+        
+        // Clear form on page load to prevent data persistence
+        window.addEventListener('load', function() {
+            document.getElementById('loginForm').reset();
+            loginAttempted = false;
+        });
+    </script>
+</body>
+</html>
